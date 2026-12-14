@@ -147,7 +147,7 @@ document.querySelectorAll('.fq').forEach(b=>b.onclick=()=>{
 // ---- quiz dialog ----
 let quiz=null;
 const LET='ABC';
-el.addEventListener('click',e=>{const b=e.target.closest('.qbtn');if(b)openQuiz(+b.dataset.m,b.dataset.k)});
+el.addEventListener('click',e=>{const b=e.target.closest('.qbtn:not(.jbtn)');if(b)openQuiz(+b.dataset.m,b.dataset.k)});
 function openQuiz(m,k){
   if(needLogin())return;
   quiz={m,k,qs:(QZ[lang]||QZ.en)[m][k],n:0,score:0};
