@@ -10,3 +10,8 @@ end;
 $$;
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Keep every quiz attempt (with its date) instead of only the last one per module/audience.
+alter table public.quiz_results drop constraint quiz_results_pkey;
+alter table public.quiz_results add column id bigint generated always as identity primary key;
+create index if not exists quiz_results_user_idx on public.quiz_results (user_id, updated_at);
