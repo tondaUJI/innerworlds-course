@@ -84,11 +84,12 @@ $('ax').onclick=()=>$('ad').close();
 $('af').onsubmit=async e=>{
   e.preventDefault();
   const email=$('ae').value,password=$('ap').value;
-  const {error}=mode==='up'
+  const {data,error}=mode==='up'
     ?await sb.auth.signUp({email,password,options:{data:{audience:$('aa').value},emailRedirectTo:location.origin+location.pathname}})
     :await sb.auth.signInWithPassword({email,password});
-  $('am').textContent=error?`${T[lang].err}: ${error.message}`:mode==='up'?T[lang].checkMail:'';
-  if(!error&&mode==='in')$('ad').close();
+  // With email confirmation off, signUp returns a session: the user is already signed in.
+  $('am').textContent=error?`${T[lang].err}: ${error.message}`:mode==='up'&&!data.session?T[lang].checkMail:'';
+  if(!error&&(mode==='in'||data.session))$('ad').close();
 };
 $('px').onclick=()=>$('pd').close();
 $('pf').onsubmit=async e=>{
