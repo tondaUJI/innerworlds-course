@@ -28,7 +28,7 @@ crisisMore:"Other countries: findahelpline.com",
 privH:"Privacy notice",privDraft:"Draft, pending review by the project's data protection officer.",
 privacy:[
 ["Who we are","The InnerWorlds Mental Health Platform is an educational project. You can contact us at {{CONTACT}}."],
-["What we collect","Only if you create an account: your email address, your password (stored in encrypted form by our provider; we cannot see it), the profile you choose (teacher, 12–14 or 15–18) and your quiz results. If you sign in with Google, we receive your email address and your Google account identifier, never your Google password."],
+["What we collect","Only if you create an account: your email address, your password (stored in encrypted form by our provider; we cannot see it), the profile you choose (teacher, 12–14 or 15–18) and your quiz results. If you sign in with Google, we receive your email address and your Google account identifier, never your Google password. We also store the country and language you choose, and how far you have watched each video on the platform."],
 ["Why we collect it","To let you sign in and keep your progress. The legal basis is your consent. We do not use your data for advertising or profiling, and we never sell it."],
 ["Without an account","You can use the whole site without an account. We then collect no personal data. Your browser stores your language and theme on your own device."],
 ["Who processes your data","Supabase (account and database provider), GitHub Pages (site hosting, which may log IP addresses) and, only if you choose it, Google (sign-in)."],

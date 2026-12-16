@@ -27,7 +27,7 @@ crisisMore:"Alte țări: findahelpline.com",
 privH:"Notă de confidențialitate",privDraft:"Ciornă, în așteptarea verificării de către responsabilul cu protecția datelor al proiectului.",
 privacy:[
 ["Cine suntem","Platforma InnerWorlds pentru sănătate mintală este un proiect educativ. Ne poți contacta la {{CONTACT}}."],
-["Ce colectăm","Doar dacă îți creezi un cont: adresa ta de email, parola (stocată criptat de furnizorul nostru; noi nu o putem vedea), profilul ales (profesor, 12–14 sau 15–18) și rezultatele tale la teste. Dacă te conectezi cu Google, primim adresa ta de email și identificatorul contului Google, niciodată parola ta Google."],
+["Ce colectăm","Doar dacă îți creezi un cont: adresa ta de email, parola (stocată criptat de furnizorul nostru; noi nu o putem vedea), profilul ales (profesor, 12–14 sau 15–18) și rezultatele tale la teste. Dacă te conectezi cu Google, primim adresa ta de email și identificatorul contului Google, niciodată parola ta Google. Păstrăm, de asemenea, țara și limba pe care le alegi și cât ai urmărit din fiecare videoclip pe platformă."],
 ["De ce o colectăm","Ca să te poți conecta și să îți păstrăm progresul. Baza legală este consimțământul tău. Nu îți folosim datele pentru publicitate sau profilare și nu le vindem niciodată."],
 ["Fără cont","Poți folosi tot site-ul fără cont. În acest caz nu colectăm date personale. Browserul tău reține limba și tema pe dispozitivul tău."],
 ["Cine îți prelucrează datele","Supabase (furnizorul contului și al bazei de date), GitHub Pages (găzduirea site-ului, care poate înregistra adrese IP) și, doar dacă alegi tu, Google (conectarea)."],

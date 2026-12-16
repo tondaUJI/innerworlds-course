@@ -27,7 +27,7 @@ crisisMore:"Altres països: findahelpline.com",
 privH:"Avís de privacitat",privDraft:"Esborrany, pendent de revisió pel delegat de protecció de dades del projecte.",
 privacy:[
 ["Qui som","La InnerWorlds Mental Health Platform és un projecte educatiu. Pots contactar amb nosaltres a {{CONTACT}}."],
-["Què recollim","Només si crees un compte: la teua adreça de correu electrònic, la teua contrasenya (el nostre proveïdor la desa xifrada; nosaltres no la podem veure), el perfil que triïs (docent, 12–14 o 15–18) i els resultats dels qüestionaris. Si inicies sessió amb Google, rebem la teua adreça de correu i l'identificador del teu compte de Google, mai la teua contrasenya de Google."],
+["Què recollim","Només si crees un compte: la teua adreça de correu electrònic, la teua contrasenya (el nostre proveïdor la desa xifrada; nosaltres no la podem veure), el perfil que triïs (docent, 12–14 o 15–18) i els resultats dels qüestionaris. Si inicies sessió amb Google, rebem la teua adreça de correu i l'identificador del teu compte de Google, mai la teua contrasenya de Google. També desem el país i la llengua que triïs i fins on has vist cada vídeo a la plataforma."],
 ["Per què ho recollim","Perquè puguis iniciar sessió i conservar el teu progrés. La base legal és el teu consentiment. No fem servir les teues dades per a publicitat ni per a elaborar perfils, i mai les venem."],
 ["Sense compte","Pots fer servir tot el web sense compte. Aleshores no recollim cap dada personal. El teu navegador desa l'idioma i el tema al teu propi dispositiu."],
 ["Qui tracta les teues dades","Supabase (proveïdor del compte i de la base de dades), GitHub Pages (allotjament del web, que pot registrar adreces IP) i, només si ho tries, Google (inici de sessió)."],

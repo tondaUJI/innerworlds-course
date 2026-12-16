@@ -49,7 +49,7 @@ function paintAch(){
 let user=null,res={},hist=[],mode='in',asked=false;
 
 const render0=render;
-render=function(){render0();paintAcc();paintBadges();paintCountries();saveLang()};
+render=function(){render0();paintAcc();paintBadges();paintVid();paintCountries();saveLang()};
 
 // Remember each user's interface language, for statistics. Deferred: no awaits inside onAuthStateChange.
 function saveLang(){
@@ -65,6 +65,22 @@ function paintCountries(){
   for(const id of ['cty','pcty']){const s=$(id),v=s.value;s.innerHTML=opts;s.value=v}
 }
 
+// Video progress (signed-in users): furthest point reached, saved every 10 s of new progress and on pause/end/close.
+let prog={};
+function paintVid(){
+  document.querySelectorAll('a[data-v]').forEach(a=>{let b=a.querySelector('.vb');if(!b){b=document.createElement('span');b.className='vb';a.append(b)}
+    const p=prog[a.dataset.v];b.textContent=p?(p.seconds/p.duration>=.9?' ✓':` ${Math.round(100*p.seconds/p.duration)}%`):''});
+}
+const vv=$('vv');
+function saveProg(force){
+  if(!user||!vv.dataset.k||!(vv.duration>0))return;
+  const k=vv.dataset.k,s=vv.ended?vv.duration:vv.currentTime,p=prog[k]||{seconds:0};
+  if(s<=p.seconds||(!force&&s-p.seconds<10))return;
+  prog[k]={video:k,seconds:s,duration:vv.duration};paintVid();
+  sb.from('video_progress').upsert({user_id:user.id,...prog[k],updated_at:new Date().toISOString()}).then(({error})=>{if(error)console.warn('video_progress',error.message)});
+}
+vv.addEventListener('timeupdate',()=>saveProg(false));
+['pause','ended'].forEach(e=>vv.addEventListener(e,()=>saveProg(true)));
 function paintBadges(){
   document.querySelectorAll('.bdg').forEach(b=>{const r=res[b.dataset.m+b.dataset.k];b.textContent=r?` ✓ ${r.score}/${r.total}`:sb&&!user?' 🔒':''});
 }
@@ -135,10 +151,11 @@ $('md-del').onclick=async()=>{
 async function loadResults(){
   const {data}=await sb.from('quiz_results').select('module,audience,score,total,updated_at').order('updated_at');
   hist=data||[];res={};hist.forEach(r=>res[r.module+r.audience]=r); // badges show the latest attempt
+  const {data:vp}=await sb.from('video_progress').select('video,seconds,duration');prog={};(vp||[]).forEach(r=>prog[r.video]=r);
   render();
 }
 if(sb)sb.auth.onAuthStateChange((ev,s)=>{
-  user=s?.user||null;res={};hist=[];
+  user=s?.user||null;res={};hist=[];prog={};
   if(ev==='PASSWORD_RECOVERY'){$('rm').textContent='';$('rd').showModal()}
   const a=user?.user_metadata?.audience;if(a)aud=a;
   render();

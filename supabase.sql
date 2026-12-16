@@ -24,3 +24,17 @@ end;
 $$;
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Video progress: furthest point reached per user and video (key "module.audience", e.g. "4.2").
+create table if not exists public.video_progress (
+  user_id    uuid not null default auth.uid() references auth.users on delete cascade,
+  video      text not null check (video ~ '^[0-9]{1,2}\.[1-3]$'),
+  seconds    real not null check (seconds >= 0),
+  duration   real not null check (duration > 0),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, video)
+);
+alter table public.video_progress enable row level security;
+create policy "read own vp"   on public.video_progress for select using (auth.uid() = user_id);
+create policy "insert own vp" on public.video_progress for insert with check (auth.uid() = user_id);
+create policy "update own vp" on public.video_progress for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
