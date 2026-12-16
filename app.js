@@ -12,6 +12,16 @@ const VID=[
 {t:"1DtkKnEW0lG0N4nEjpMMg-aZEZ5wP5_5E",a1:"1CJuHsogGTySOtLXxmw0_QbSFjFnHTDKH",a2:"1LoT-uPszj7wrLogkjijdv-PnPzOlhTda"}
 ];
 const videoUrl=(m,i,k)=>`https://drive.google.com/file/d/${VID[i][k]}/view`;
+// Videos hosted here (videos/, subs/) play in our own player with translated subtitles at the top; the
+// rest fall back to Drive. 2.3 and 5.3 are wrong files on Drive and are not hosted until fixed.
+const vk=(i,k)=>`${i+1}.${{t:1,a1:2,a2:3}[k]}`,vKey=(i,k)=>['2.3','5.3'].includes(vk(i,k))?'':vk(i,k);
+const SUBS={es:'Español',ro:'Română',el:'Ελληνικά'},SUBL={es:'es',ca:'es',ro:'ro',el:'el'};
+function playVid(key){const v=document.getElementById('vv');v.innerHTML=Object.keys(SUBS).map(l=>`<track kind="subtitles" srclang="${l}" label="${SUBS[l]}" src="subs/${key}_${l}.vtt">`).join('');v.src=`videos/${key}.mp4`;const on=()=>[...v.textTracks].forEach(tt=>tt.mode=tt.language===SUBL[lang]?'showing':'disabled');on();v.addEventListener('loadedmetadata',on,{once:true});const d=document.getElementById('vd');d.onclose=()=>v.pause();d.showModal();v.play().catch(()=>{})}
+// Transcript in the interface language (Catalan uses Spanish; English/German the English original); loaded on first use.
+const TRB={en:'📃 Transcript',es:'📃 Transcripción',ca:'📃 Transcripció',el:'📃 Κείμενο',ro:'📃 Transcriere',de:'📃 Transkript'},TRL={es:'es',ca:'es',ro:'ro',el:'el'};
+function showTr(key){const go=()=>{const x=TRX[key]||{},e=x[TRL[lang]]||x.en,esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));document.getElementById('tb').innerHTML=`<h3>${esc(e[0])}</h3>`+e[1].split(/\n\s*\n/).map(p=>`<p>${esc(p).replace(/\n/g,' ')}</p>`).join('');document.getElementById('td').showModal()};if(typeof TRX!=='undefined')go();else{const s=document.createElement('script');s.src='transcripts.js';s.onload=go;document.head.appendChild(s)}}
+document.addEventListener('click',e=>{const b=e.target.closest('.tbtn');if(b)showTr(b.dataset.v)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-v]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();playVid(a.dataset.v)});
 const ICONS=['🚦','⚖️','🎨','🔎','🤝','🌱','😴','📱','🌍','🧭'];
 const T={
 en:{nav1:"About",nav2:"Modules",nav3:"Quiz",
@@ -131,7 +141,7 @@ function render(){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=t[e.dataset.i]);
   document.getElementById('lg').value=lang;
-  el.innerHTML=M.map((m,i)=>{const p=aud!=='all'&&typeof PX!=='undefined'&&(PX[lang]||PX.en)[i][aud],x=typeof MX!=='undefined'&&(MX[lang]||MX.en)[i],c=p?[m[lang][0],m[lang][1],p[0],p[1]]:x?[m[lang][0],m[lang][1],x.sum,m[lang][3]]:m[lang];return `<article class="mod c${i%5}"><div class="mh"><span class="ic" aria-hidden="true">${ICONS[i]}</span><div><div class="num">${t.mod} ${i+1}</div><h3>${c[0]}</h3></div></div><div class="chips">${c[1].split(/[;,]\s*/).filter(Boolean).map(x=>`<span>${x}</span>`).join('')}</div>${scheme(i,t)}<p class="sum">${c[2]}</p>${c[3]?`<div class="msg"><b>💡 ${t.key}</b> ${c[3]}</div>`:''}<div class="aud">${Object.keys(t.A).map(k=>`<div class="row" data-a="${k}"><span>${t.A[k]}</span><span>${videoUrl(m,i,k)?`<a href="${videoUrl(m,i,k)}" target="_blank" rel="noopener">${t.video}</a>`:''}<button class="qbtn jbtn" data-m="${i}" data-k="${k}">${t.jBtn||'📄'}</button><button class="qbtn" data-m="${i}" data-k="${k}">${t.quiz}<span class="bdg" data-m="${i}" data-k="${k}"></span></button></span></div>`).join('')}</div></article>`}).join('');
+  el.innerHTML=M.map((m,i)=>{const p=aud!=='all'&&typeof PX!=='undefined'&&(PX[lang]||PX.en)[i][aud],x=typeof MX!=='undefined'&&(MX[lang]||MX.en)[i],c=p?[m[lang][0],m[lang][1],p[0],p[1]]:x?[m[lang][0],m[lang][1],x.sum,m[lang][3]]:m[lang];return `<article class="mod c${i%5}"><div class="mh"><span class="ic" aria-hidden="true">${ICONS[i]}</span><div><div class="num">${t.mod} ${i+1}</div><h3>${c[0]}</h3></div></div><div class="chips">${c[1].split(/[;,]\s*/).filter(Boolean).map(x=>`<span>${x}</span>`).join('')}</div>${scheme(i,t)}<p class="sum">${c[2]}</p>${c[3]?`<div class="msg"><b>💡 ${t.key}</b> ${c[3]}</div>`:''}<div class="aud">${Object.keys(t.A).map(k=>`<div class="row" data-a="${k}"><span>${t.A[k]}</span><span>${videoUrl(m,i,k)?`<a href="${videoUrl(m,i,k)}"${vKey(i,k)?` data-v="${vKey(i,k)}"`:''} target="_blank" rel="noopener">${t.video}</a>`:''}<button class="qbtn tbtn" data-v="${vk(i,k)}">${TRB[lang]}</button><button class="qbtn jbtn" data-m="${i}" data-k="${k}">${t.jBtn||'📄'}</button><button class="qbtn" data-m="${i}" data-k="${k}">${t.quiz}<span class="bdg" data-m="${i}" data-k="${k}"></span></button></span></div>`).join('')}</div></article>`}).join('');
   filter();
 }
 function filter(){
