@@ -1,10 +1,10 @@
 // Quizzes + Supabase accounts. Loaded after app.js/extra.js/quizzes.*.js; shares their globals.
-Object.assign(T.en,{ctry:"Country (optional)",ctryO:"Other",histH:"Quiz history",next:"Next",finish:"Finish",qOf:"Question {n} of {t}",right:"Correct!",wrong:"Not quite.",msgHi:"Great job!",msgMid:"Good effort. Read the explanations and try again.",msgLow:"Keep going. Every attempt helps you learn.",pickT:"Choose your profile",save:"Save",google:"Continue with Google",signIn:"Sign in",signUp:"Create account",signOut:"Sign out",email:"Email",pass:"Password (min. 8 characters)",who:"I am…",noAcc:"No account? Create one",haveAcc:"Already have an account? Sign in",checkMail:"Check your email to confirm your account.",err:"Something went wrong",close:"Close",check:"Check answers",answerAll:"Answer every question first.",score:"Score",retry:"Try again",saved:"Result saved to your account.",loginToSave:"Sign in to save your results."});
-Object.assign(T.es,{ctry:"País (opcional)",ctryO:"Otro",histH:"Historial de quizzes",next:"Siguiente",finish:"Terminar",qOf:"Pregunta {n} de {t}",right:"¡Correcto!",wrong:"No del todo.",msgHi:"¡Muy bien!",msgMid:"Buen intento. Lee las explicaciones y vuelve a probar.",msgLow:"Sigue adelante. Cada intento te ayuda a aprender.",pickT:"Elige tu perfil",save:"Guardar",google:"Continuar con Google",signIn:"Iniciar sesión",signUp:"Crear cuenta",signOut:"Cerrar sesión",email:"Correo electrónico",pass:"Contraseña (mín. 8 caracteres)",who:"Soy…",noAcc:"¿No tienes cuenta? Crea una",haveAcc:"¿Ya tienes cuenta? Inicia sesión",checkMail:"Revisa tu correo para confirmar la cuenta.",err:"Algo ha ido mal",close:"Cerrar",check:"Comprobar respuestas",answerAll:"Responde primero a todas las preguntas.",score:"Puntuación",retry:"Intentarlo de nuevo",saved:"Resultado guardado en tu cuenta.",loginToSave:"Inicia sesión para guardar tus resultados."});
-Object.assign(T.ca,{ctry:"País (opcional)",ctryO:"Altre",histH:"Historial de qüestionaris",next:"Següent",finish:"Acaba",qOf:"Pregunta {n} de {t}",right:"Correcte!",wrong:"No del tot.",msgHi:"Molt bé!",msgMid:"Bon intent. Llig les explicacions i torna-ho a provar.",msgLow:"Continua. Cada intent t'ajuda a aprendre.",pickT:"Tria el teu perfil",save:"Guarda",google:"Continua amb Google",signIn:"Inicia la sessió",signUp:"Crea un compte",signOut:"Tanca la sessió",email:"Correu electrònic",pass:"Contrasenya (mín. 8 caràcters)",who:"Sóc…",noAcc:"No tens compte? Crea'n un",haveAcc:"Ja tens compte? Inicia la sessió",checkMail:"Revisa el correu per a confirmar el compte.",err:"Alguna cosa ha anat malament",close:"Tanca",check:"Comprova les respostes",answerAll:"Respon primer a totes les preguntes.",score:"Puntuació",retry:"Torna-ho a provar",saved:"Resultat guardat al teu compte.",loginToSave:"Inicia la sessió per a guardar els resultats."});
-Object.assign(T.el,{ctry:"Χώρα (προαιρετικό)",ctryO:"Άλλη",histH:"Ιστορικό κουίζ",next:"Επόμενο",finish:"Τέλος",qOf:"Ερώτηση {n} από {t}",right:"Σωστά!",wrong:"Όχι ακριβώς.",msgHi:"Μπράβο!",msgMid:"Καλή προσπάθεια. Διάβασε τις εξηγήσεις και δοκίμασε ξανά.",msgLow:"Συνέχισε. Κάθε προσπάθεια σε βοηθά να μάθεις.",pickT:"Επίλεξε το προφίλ σου",save:"Αποθήκευση",google:"Συνέχεια με Google",signIn:"Σύνδεση",signUp:"Δημιουργία λογαριασμού",signOut:"Αποσύνδεση",email:"Email",pass:"Κωδικός (τουλ. 8 χαρακτήρες)",who:"Είμαι…",noAcc:"Δεν έχεις λογαριασμό; Δημιούργησε έναν",haveAcc:"Έχεις ήδη λογαριασμό; Σύνδεση",checkMail:"Έλεγξε το email σου για να επιβεβαιώσεις τον λογαριασμό.",err:"Κάτι πήγε στραβά",close:"Κλείσιμο",check:"Έλεγχος απαντήσεων",answerAll:"Απάντησε πρώτα σε όλες τις ερωτήσεις.",score:"Βαθμολογία",retry:"Δοκίμασε ξανά",saved:"Το αποτέλεσμα αποθηκεύτηκε στον λογαριασμό σου.",loginToSave:"Συνδέσου για να αποθηκεύσεις τα αποτελέσματά σου."});
-Object.assign(T.ro,{ctry:"Țara (opțional)",ctryO:"Alta",histH:"Istoricul testelor",next:"Următoarea",finish:"Termină",qOf:"Întrebarea {n} din {t}",right:"Corect!",wrong:"Nu chiar.",msgHi:"Bravo!",msgMid:"Efort bun. Citește explicațiile și încearcă din nou.",msgLow:"Continuă. Fiecare încercare te ajută să înveți.",pickT:"Alege-ți profilul",save:"Salvează",google:"Continuă cu Google",signIn:"Autentificare",signUp:"Creează cont",signOut:"Deconectare",email:"E-mail",pass:"Parolă (min. 8 caractere)",who:"Sunt…",noAcc:"Nu ai cont? Creează unul",haveAcc:"Ai deja cont? Autentifică-te",checkMail:"Verifică e-mailul pentru a confirma contul.",err:"Ceva nu a mers bine",close:"Închide",check:"Verifică răspunsurile",answerAll:"Răspunde mai întâi la toate întrebările.",score:"Scor",retry:"Încearcă din nou",saved:"Rezultatul a fost salvat în contul tău.",loginToSave:"Autentifică-te pentru a salva rezultatele."});
-Object.assign(T.de,{ctry:"Land (optional)",ctryO:"Anderes",histH:"Quiz-Verlauf",next:"Weiter",finish:"Fertig",qOf:"Frage {n} von {t}",right:"Richtig!",wrong:"Nicht ganz.",msgHi:"Super gemacht!",msgMid:"Guter Versuch. Lies die Erklärungen und versuche es nochmal.",msgLow:"Bleib dran. Jeder Versuch hilft dir beim Lernen.",pickT:"Wähle dein Profil",save:"Speichern",google:"Weiter mit Google",signIn:"Anmelden",signUp:"Konto erstellen",signOut:"Abmelden",email:"E-Mail",pass:"Passwort (mind. 8 Zeichen)",who:"Ich bin…",noAcc:"Noch kein Konto? Jetzt erstellen",haveAcc:"Schon ein Konto? Anmelden",checkMail:"Bestätige dein Konto über die E-Mail, die wir dir geschickt haben.",err:"Etwas ist schiefgelaufen",close:"Schließen",check:"Antworten prüfen",answerAll:"Beantworte zuerst alle Fragen.",score:"Ergebnis",retry:"Nochmal versuchen",saved:"Ergebnis in deinem Konto gespeichert.",loginToSave:"Melde dich an, um deine Ergebnisse zu speichern."});
+Object.assign(T.en,{ctry:"Country",ctryO:"Other",histH:"Quiz history",next:"Next",finish:"Finish",qOf:"Question {n} of {t}",right:"Correct!",wrong:"Not quite.",msgHi:"Great job!",msgMid:"Good effort. Read the explanations and try again.",msgLow:"Keep going. Every attempt helps you learn.",pickT:"Choose your profile",save:"Save",google:"Continue with Google",signIn:"Sign in",signUp:"Create account",signOut:"Sign out",email:"Email",pass:"Password (min. 8 characters)",who:"I am…",noAcc:"No account? Create one",haveAcc:"Already have an account? Sign in",checkMail:"Check your email to confirm your account.",err:"Something went wrong",close:"Close",check:"Check answers",answerAll:"Answer every question first.",score:"Score",retry:"Try again",saved:"Result saved to your account.",loginToSave:"Sign in to save your results."});
+Object.assign(T.es,{ctry:"País",ctryO:"Otro",histH:"Historial de quizzes",next:"Siguiente",finish:"Terminar",qOf:"Pregunta {n} de {t}",right:"¡Correcto!",wrong:"No del todo.",msgHi:"¡Muy bien!",msgMid:"Buen intento. Lee las explicaciones y vuelve a probar.",msgLow:"Sigue adelante. Cada intento te ayuda a aprender.",pickT:"Elige tu perfil",save:"Guardar",google:"Continuar con Google",signIn:"Iniciar sesión",signUp:"Crear cuenta",signOut:"Cerrar sesión",email:"Correo electrónico",pass:"Contraseña (mín. 8 caracteres)",who:"Soy…",noAcc:"¿No tienes cuenta? Crea una",haveAcc:"¿Ya tienes cuenta? Inicia sesión",checkMail:"Revisa tu correo para confirmar la cuenta.",err:"Algo ha ido mal",close:"Cerrar",check:"Comprobar respuestas",answerAll:"Responde primero a todas las preguntas.",score:"Puntuación",retry:"Intentarlo de nuevo",saved:"Resultado guardado en tu cuenta.",loginToSave:"Inicia sesión para guardar tus resultados."});
+Object.assign(T.ca,{ctry:"País",ctryO:"Altre",histH:"Historial de qüestionaris",next:"Següent",finish:"Acaba",qOf:"Pregunta {n} de {t}",right:"Correcte!",wrong:"No del tot.",msgHi:"Molt bé!",msgMid:"Bon intent. Llig les explicacions i torna-ho a provar.",msgLow:"Continua. Cada intent t'ajuda a aprendre.",pickT:"Tria el teu perfil",save:"Guarda",google:"Continua amb Google",signIn:"Inicia la sessió",signUp:"Crea un compte",signOut:"Tanca la sessió",email:"Correu electrònic",pass:"Contrasenya (mín. 8 caràcters)",who:"Sóc…",noAcc:"No tens compte? Crea'n un",haveAcc:"Ja tens compte? Inicia la sessió",checkMail:"Revisa el correu per a confirmar el compte.",err:"Alguna cosa ha anat malament",close:"Tanca",check:"Comprova les respostes",answerAll:"Respon primer a totes les preguntes.",score:"Puntuació",retry:"Torna-ho a provar",saved:"Resultat guardat al teu compte.",loginToSave:"Inicia la sessió per a guardar els resultats."});
+Object.assign(T.el,{ctry:"Χώρα",ctryO:"Άλλη",histH:"Ιστορικό κουίζ",next:"Επόμενο",finish:"Τέλος",qOf:"Ερώτηση {n} από {t}",right:"Σωστά!",wrong:"Όχι ακριβώς.",msgHi:"Μπράβο!",msgMid:"Καλή προσπάθεια. Διάβασε τις εξηγήσεις και δοκίμασε ξανά.",msgLow:"Συνέχισε. Κάθε προσπάθεια σε βοηθά να μάθεις.",pickT:"Επίλεξε το προφίλ σου",save:"Αποθήκευση",google:"Συνέχεια με Google",signIn:"Σύνδεση",signUp:"Δημιουργία λογαριασμού",signOut:"Αποσύνδεση",email:"Email",pass:"Κωδικός (τουλ. 8 χαρακτήρες)",who:"Είμαι…",noAcc:"Δεν έχεις λογαριασμό; Δημιούργησε έναν",haveAcc:"Έχεις ήδη λογαριασμό; Σύνδεση",checkMail:"Έλεγξε το email σου για να επιβεβαιώσεις τον λογαριασμό.",err:"Κάτι πήγε στραβά",close:"Κλείσιμο",check:"Έλεγχος απαντήσεων",answerAll:"Απάντησε πρώτα σε όλες τις ερωτήσεις.",score:"Βαθμολογία",retry:"Δοκίμασε ξανά",saved:"Το αποτέλεσμα αποθηκεύτηκε στον λογαριασμό σου.",loginToSave:"Συνδέσου για να αποθηκεύσεις τα αποτελέσματά σου."});
+Object.assign(T.ro,{ctry:"Țara",ctryO:"Alta",histH:"Istoricul testelor",next:"Următoarea",finish:"Termină",qOf:"Întrebarea {n} din {t}",right:"Corect!",wrong:"Nu chiar.",msgHi:"Bravo!",msgMid:"Efort bun. Citește explicațiile și încearcă din nou.",msgLow:"Continuă. Fiecare încercare te ajută să înveți.",pickT:"Alege-ți profilul",save:"Salvează",google:"Continuă cu Google",signIn:"Autentificare",signUp:"Creează cont",signOut:"Deconectare",email:"E-mail",pass:"Parolă (min. 8 caractere)",who:"Sunt…",noAcc:"Nu ai cont? Creează unul",haveAcc:"Ai deja cont? Autentifică-te",checkMail:"Verifică e-mailul pentru a confirma contul.",err:"Ceva nu a mers bine",close:"Închide",check:"Verifică răspunsurile",answerAll:"Răspunde mai întâi la toate întrebările.",score:"Scor",retry:"Încearcă din nou",saved:"Rezultatul a fost salvat în contul tău.",loginToSave:"Autentifică-te pentru a salva rezultatele."});
+Object.assign(T.de,{ctry:"Land",ctryO:"Anderes",histH:"Quiz-Verlauf",next:"Weiter",finish:"Fertig",qOf:"Frage {n} von {t}",right:"Richtig!",wrong:"Nicht ganz.",msgHi:"Super gemacht!",msgMid:"Guter Versuch. Lies die Erklärungen und versuche es nochmal.",msgLow:"Bleib dran. Jeder Versuch hilft dir beim Lernen.",pickT:"Wähle dein Profil",save:"Speichern",google:"Weiter mit Google",signIn:"Anmelden",signUp:"Konto erstellen",signOut:"Abmelden",email:"E-Mail",pass:"Passwort (mind. 8 Zeichen)",who:"Ich bin…",noAcc:"Noch kein Konto? Jetzt erstellen",haveAcc:"Schon ein Konto? Anmelden",checkMail:"Bestätige dein Konto über die E-Mail, die wir dir geschickt haben.",err:"Etwas ist schiefgelaufen",close:"Schließen",check:"Antworten prüfen",answerAll:"Beantworte zuerst alle Fragen.",score:"Ergebnis",retry:"Nochmal versuchen",saved:"Ergebnis in deinem Konto gespeichert.",loginToSave:"Melde dich an, um deine Ergebnisse zu speichern."});
 
 for(const l in N)Object.assign(T[l],N[l]);
 const LTT={"en": "Sign in to take the quizzes. Your results are saved to your account.", "es": "Inicia sesión para hacer los quizzes. Tus resultados se guardan en tu cuenta.", "ca": "Inicia la sessió per a fer els quizzes. Els teus resultats es guarden al teu compte.", "el": "Συνδέσου για να κάνεις τα κουίζ. Τα αποτελέσματά σου αποθηκεύονται στον λογαριασμό σου.", "ro": "Autentifică-te pentru a face quizurile. Rezultatele tale sunt salvate în contul tău.", "de": "Melde dich an, um die Quizze zu machen. Deine Ergebnisse werden in deinem Konto gespeichert."};
@@ -57,7 +57,7 @@ function saveLang(){
   user.user_metadata={...user.user_metadata,lang};
   setTimeout(()=>sb.auth.updateUser({data:{lang}}),0);
 }
-// Optional country, asked at sign-up. Names come from the browser in the current language.
+// Country, asked once at sign-up. Names come from the browser in the current language.
 const CTRY=['AT','CY','DE','ES','GR','RO','SI'];
 function paintCountries(){
   const t=T[lang],dn=new Intl.DisplayNames([lang],{type:'region'});
@@ -103,13 +103,22 @@ function openAuth(m){
   $('as').textContent=m==='up'?t.signUp:t.signIn;
   $('asw').textContent=m==='up'?t.haveAcc:t.noAcc;
   $('aw').hidden=$('ctyw').hidden=m!=='up';
-  $('ac').hidden=m!=='up';$('acb').required=m==='up';$('afw').hidden=m==='up';
+  $('ac').hidden=m!=='up';$('acb').required=$('aa').required=$('cty').required=m==='up';$('afw').hidden=m==='up';
   $('ap').autocomplete=m==='up'?'new-password':'current-password';
   $('am').textContent='';
   $('ad').showModal();
 }
 $('asw').onclick=e=>{e.preventDefault();openAuth(mode==='up'?'in':'up')};
-$('ag').onclick=()=>sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
+// Google leaves the page, so the sign-up answers wait in this tab until the new account comes back.
+const PEND='iw-signup';
+$('ag').onclick=()=>{
+  try{sessionStorage.removeItem(PEND)}catch(e){}
+  if(mode==='up'){
+    if(!['aa','cty','acb'].every(id=>$(id).reportValidity()))return;
+    try{sessionStorage.setItem(PEND,JSON.stringify({audience:$('aa').value,country:$('cty').value}))}catch(e){}
+  }
+  sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
+};
 $('ax').onclick=()=>$('ad').close();
 $('af').onsubmit=async e=>{
   e.preventDefault();
@@ -121,12 +130,15 @@ $('af').onsubmit=async e=>{
   $('am').textContent=error?`${T[lang].err}: ${error.message}`:mode==='up'&&!data.session?T[lang].checkMail:'';
   if(!error&&(mode==='in'||data.session))$('ad').close();
 };
-$('px').onclick=()=>$('pd').close();
+async function saveProfile(audience,country){
+  const {data,error}=await sb.auth.updateUser({data:{audience,country}});
+  if(data?.user){user=data.user;aud=audience;render()}
+  return error;
+}
 $('pf').onsubmit=async e=>{
   e.preventDefault();
-  const {data}=await sb.auth.updateUser({data:{audience:$('pa').value,country:$('pcty').value}});
-  if(data?.user){user=data.user;aud=$('pa').value;render()}
-  $('pd').close();
+  const error=await saveProfile($('pa').value,$('pcty').value);
+  if(error)$('pm').textContent=`${T[lang].err}: ${error.message}`;else $('pd').close();
 };
 $('afg').onclick=async e=>{
   e.preventDefault();
@@ -154,12 +166,18 @@ async function loadResults(){
   const {data:vp}=await sb.from('video_progress').select('video,seconds,duration');prog={};(vp||[]).forEach(r=>prog[r.video]=r);
   render();
 }
+// Accounts created with Google have no profile yet: use the sign-up answers, or ask once if they came in through "Sign in".
+async function finishSignUp(){
+  let p=null;try{p=JSON.parse(sessionStorage.getItem(PEND));sessionStorage.removeItem(PEND)}catch(e){}
+  if(p&&!await saveProfile(p.audience,p.country))return;
+  $('pa').value=p?.audience||'';$('pcty').value=p?.country||'';$('pm').textContent='';$('pd').showModal();
+}
 if(sb)sb.auth.onAuthStateChange((ev,s)=>{
   user=s?.user||null;res={};hist=[];prog={};
   if(ev==='PASSWORD_RECOVERY'){$('rm').textContent='';$('rd').showModal()}
   const a=user?.user_metadata?.audience;if(a)aud=a;
   render();
-  if(user&&!a&&!asked&&ev!=='PASSWORD_RECOVERY'){asked=true;$('pa').value='a1';$('pd').showModal()} // first login without a profile (e.g. Google)
+  if(user&&!a&&!asked&&ev!=='PASSWORD_RECOVERY'){asked=true;setTimeout(finishSignUp,0)} // brand-new Google account
   if(user)setTimeout(loadResults,0); // don't await supabase calls inside this callback
 });
 
@@ -248,7 +266,8 @@ function paintHelp(){
 const render1=render;
 render=function(){render1();paintHelp()};
 // ---- every dialog: corner ✕ button, and closes when clicking outside it ----
-document.querySelectorAll('dialog').forEach(d=>{
+$('pd').addEventListener('cancel',e=>e.preventDefault()); // the profile is part of creating the account
+document.querySelectorAll('dialog:not(#pd)').forEach(d=>{
   const x=document.createElement('button');
   x.type='button';x.className='x';x.textContent='✕';x.onclick=()=>d.close();
   d.prepend(x);

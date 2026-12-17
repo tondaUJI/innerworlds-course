@@ -108,7 +108,7 @@ dialog{border:0;border-radius:18px;max-width:640px;width:calc(100% - 32px);paddi
 .sch.steps>div::before{counter-increment:s;content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.8rem;margin-top:1px}
 .mod.c2 .sch.steps>div::before{color:#111}
 .sch.tags{display:flex;flex-wrap:wrap}.sch.tags>div{border-left-width:1px;border-radius:999px;padding:3px 12px;align-items:center}.sch.tags .e{font-size:1rem}
-dialog{position:fixed}
+dialog{position:fixed}[hidden]{display:none!important}
 .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:var(--cream);color:var(--ink);font-size:1rem;cursor:pointer;z-index:1}
 .x:hover{background:var(--line)}
 .dlg h3,.qh{padding-right:36px}
@@ -210,7 +210,7 @@ header .wrap{flex-wrap:wrap}nav{display:flex;flex-wrap:wrap;align-items:center;g
 <h3 id="at"></h3>
 <label><span data-i="email"></span><input id="ae" type="email" required autocomplete="email"></label>
 <label><span data-i="pass"></span><input id="ap" type="password" required minlength="8" autocomplete="current-password"></label>
-<label id="aw"><span data-i="who"></span><select id="aa"><option value="t" data-i="tT"></option><option value="a1" data-i="tA1"></option><option value="a2" data-i="tA2"></option></select></label>
+<label id="aw"><span data-i="who"></span><select id="aa"><option value="">—</option><option value="t" data-i="tT"></option><option value="a1" data-i="tA1"></option><option value="a2" data-i="tA2"></option></select></label>
 <label id="ctyw"><span data-i="ctry"></span><select id="cty"></select></label>
 <label id="ac" class="chk"><input type="checkbox" id="acb"> <span data-i="consent"></span> <a href="privacy.html" target="_blank" rel="noopener" data-i="privL"></a></label>
 <p id="afw"><a href="#" id="afg" data-i="forgot"></a></p>
@@ -220,9 +220,9 @@ header .wrap{flex-wrap:wrap}nav{display:flex;flex-wrap:wrap;align-items:center;g
 <p><a href="#" id="asw"></a></p>
 </form></dialog>
 <dialog id="pd"><form id="pf" class="dlg"><h3 data-i="pickT"></h3>
-<label><span data-i="who"></span><select id="pa"><option value="t" data-i="tT"></option><option value="a1" data-i="tA1"></option><option value="a2" data-i="tA2"></option></select></label>
-<label><span data-i="ctry"></span><select id="pcty"></select></label>
-<div class="act"><button class="btn" type="submit" data-i="save"></button><button class="btn alt" id="px" type="button" data-i="close"></button></div></form></dialog>
+<label><span data-i="who"></span><select id="pa" required><option value="">—</option><option value="t" data-i="tT"></option><option value="a1" data-i="tA1"></option><option value="a2" data-i="tA2"></option></select></label>
+<label><span data-i="ctry"></span><select id="pcty" required></select></label>
+<div class="act"><button class="btn" type="submit" data-i="save"></button></div><p id="pm" role="status"></p></form></dialog>
 <dialog id="md"><form method="dialog" class="dlg"><h3 data-i="myAcc"></h3><p id="me"></p>
 <h4 data-i="achH" style="margin:12px 0 6px"></h4><div class="ach" id="mach"></div>
 <h4 data-i="histH" style="margin:12px 0 6px"></h4><ul class="hist" id="mhist"></ul>
