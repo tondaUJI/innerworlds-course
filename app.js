@@ -15,10 +15,10 @@ const videoUrl=(m,i,k)=>`https://drive.google.com/file/d/${VID[i][k]}/view`;
 // Videos hosted here (videos/, subs/) play in our own player with translated subtitles at the top; the
 // rest fall back to Drive. 2.3 and 5.3 are wrong files on Drive and are not hosted until fixed.
 const vk=(i,k)=>`${i+1}.${{t:1,a1:2,a2:3}[k]}`,vKey=(i,k)=>['2.3','5.3'].includes(vk(i,k))?'':vk(i,k);
-const SUBS={es:'Español',ro:'Română',el:'Ελληνικά'},SUBL={es:'es',ca:'es',ro:'ro',el:'el'};
+const SUBS={es:'Español',ro:'Română',el:'Ελληνικά',de:'Deutsch'},SUBL={es:'es',ca:'es',ro:'ro',el:'el',de:'de'};
 function playVid(key){const v=document.getElementById('vv');v.innerHTML=Object.keys(SUBS).map(l=>`<track kind="subtitles" srclang="${l}" label="${SUBS[l]}" src="subs/${key}_${l}.vtt">`).join('');v.src=`videos/${key}.mp4`;v.dataset.k=key;const on=()=>[...v.textTracks].forEach(tt=>tt.mode=tt.language===SUBL[lang]?'showing':'disabled');on();v.addEventListener('loadedmetadata',on,{once:true});const d=document.getElementById('vd');d.onclose=()=>v.pause();d.showModal();v.play().catch(()=>{})}
-// Transcript in the interface language (Catalan uses Spanish; English/German the English original); loaded on first use.
-const TRB={en:'📃 Transcript',es:'📃 Transcripción',ca:'📃 Transcripció',el:'📃 Κείμενο',ro:'📃 Transcriere',de:'📃 Transkript'},TRL={es:'es',ca:'es',ro:'ro',el:'el'};
+// Transcript in the interface language (Catalan uses Spanish); loaded on first use.
+const TRB={en:'📃 Transcript',es:'📃 Transcripción',ca:'📃 Transcripció',el:'📃 Κείμενο',ro:'📃 Transcriere',de:'📃 Transkript'},TRL={es:'es',ca:'es',ro:'ro',el:'el',de:'de'};
 function showTr(key){const go=()=>{const x=TRX[key]||{},e=x[TRL[lang]]||x.en,esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));document.getElementById('tb').innerHTML=`<h3>${esc(e[0])}</h3>`+e[1].split(/\n\s*\n/).map(p=>`<p>${esc(p).replace(/\n/g,' ')}</p>`).join('');document.getElementById('td').showModal()};if(typeof TRX!=='undefined')go();else{const s=document.createElement('script');s.src='transcripts.js';s.onload=go;document.head.appendChild(s)}}
 document.addEventListener('click',e=>{const b=e.target.closest('.tbtn');if(b)showTr(b.dataset.v)});
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-v]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();playVid(a.dataset.v)});
